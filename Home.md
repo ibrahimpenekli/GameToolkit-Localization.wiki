@@ -4,5 +4,4 @@ With [Asset Localization](https://github.com/ibrahimpenekli/GameToolkit-Localiza
 
 1. [Getting Started](https://github.com/ibrahimpenekli/GameToolkit-Localization/wiki/Getting-Started)
 2. [Localization Explorer](https://github.com/ibrahimpenekli/GameToolkit-Localization/wiki/Localization-Explorer)
-3. [Creating Asset Locale](https://github.com/ibrahimpenekli/GameToolkit-Localization/wiki/)
-4. [Quick Translate Configuration](https://github.com/ibrahimpenekli/GameToolkit-Localization/wiki/Quick-Translate-Configuration)
+3. [Quick Translate Configuration](https://github.com/ibrahimpenekli/GameToolkit-Localization/wiki/Quick-Translate-Configuration)
