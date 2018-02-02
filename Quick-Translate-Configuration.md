@@ -11,3 +11,5 @@ Google Cloud Translation API provides a simple programmatic interface for transl
 * Attach the created key file to `Google Authentication File` field.
 
 <img alt="Attach auth file" src="https://github.com/ibrahimpenekli/GameToolkit-Localization/blob/master/ReadMeImages/QuickTranslate/LocalizationSettings.png" width="600">
+
+P.S. If you want to use quick translate only in Editor, exclude the auth file when deploying your game for production. For more information how to exclude an asset [see here](https://support.unity3d.com/hc/en-us/articles/208456906-Excluding-Scripts-and-Assets-from-builds).
