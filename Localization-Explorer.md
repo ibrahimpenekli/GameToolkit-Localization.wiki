@@ -28,4 +28,4 @@ You can translate missing locale(s) automatically by clicking `Translate By` but
 
 <img alt="Quick translate" src="https://github.com/ibrahimpenekli/GameToolkit-Localization/blob/master/ReadMeImages/LocalizationExplorer/07-TranslateBy.png" width="800">
 
-  **Quick Translate** option is available only for **Text** assets and it must be configured. See [Quick Translate Configuration](https://github.com/ibrahimpenekli/GameToolkit-Localization/wiki/Quick-Translate-Configuration) to learn how to configure correctly.
+  **Quick Translate** option is available only for **Text** assets and it must be configured. See [Quick Translate Configuration](https://github.com/ibrahimpenekli/GameToolkit-Localization/wiki/Quick-Translate-Configuration) to learn how to configure it correctly.
