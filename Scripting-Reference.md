@@ -30,3 +30,48 @@ Localization.Instance.LocaleChanged += (object sender, LocaleChangedEventArgs e)
     Debug.Log("Application locale has changed from " + e.PreviousLanguage + " to " + e.CurrentLanguage);
 };
 ```
+
+### Extending Custom Localized Asset
+Creating custom localized asset is involved simple steps:
+* Extend class from `LocalizedAsset<T>`, enter your asset type for generic parameter:
+```csharp
+[CreateAssetMenu(fileName = "MyLocalizedCustomAsset", menuName = "GameToolkit/Localization/My Custom Asset")]
+public class MyLocalizedCustomAsset : LocalizedAsset<MyCustomAsset>
+```
+* Your custom localized asset automatically registered under `Localization Explorer -> Create` menu if you set `menuName` property of `CreateAssetMenu` attribute as `"GameToolkit/Localization/<your_asset_name>"`
+
+* Create serializable asset item by extending `LocaleItem<T>`, enter your asset type for generic parameter again (it is necessary for the Unity to serialize object):
+```csharp
+[Serializable]
+private class MyCustomLocaleItem : LocaleItem<MyCustomAsset> { };
+```
+
+* Define locale items array with concrete type you declared:
+```csharp
+[SerializeField]
+private MyCustomLocaleItem[] m_LocaleItems = new MyCustomLocaleItem[1];
+```
+* Finally, implement getter method for getting locale items with the base class type:
+```csharp
+public override LocaleItemBase[] LocaleItems { get { return m_LocaleItems; } }
+```
+
+Complete code:
+```csharp
+using System;
+using UnityEngine;
+using GameToolkit.Localization;
+
+[CreateAssetMenu(fileName = "MyLocalizedCustomAsset", menuName = "GameToolkit/Localization/My Custom Asset")]
+public class MyLocalizedCustomAsset : LocalizedAsset<MyCustomAsset>
+{
+    [Serializable]
+    private class MyCustomLocaleItem : LocaleItem<MyCustomAsset> { };
+
+    [SerializeField]
+    private MyCustomLocaleItem[] m_LocaleItems = new MyCustomLocaleItem[1];
+
+    public override LocaleItemBase[] LocaleItems { get { return m_LocaleItems; } }
+}
+```
+Congratulation! You have a custom localized asset that can use your game.
