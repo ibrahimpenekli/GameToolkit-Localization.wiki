@@ -12,4 +12,6 @@ Google Cloud Translation API provides a simple programmatic interface for transl
 
 <img alt="Attach auth file" src="https://github.com/ibrahimpenekli/GameToolkit-Localization/blob/master/ReadMeImages/QuickTranslate/LocalizationSettings.png" width="600">
 
-P.S. If you want to use quick translate only in Editor, exclude the auth file when deploying your game for production. For more information how to exclude an asset [see here](https://support.unity3d.com/hc/en-us/articles/208456906-Excluding-Scripts-and-Assets-from-builds).
+Finally, you can translate missing locales automatically. See [here](https://github.com/ibrahimpenekli/GameToolkit-Localization/wiki/Localization-Explorer#3-quick-translate-missing-locales).
+
+_P.S. If you want to use quick translate only in the Editor, exclude the auth file when deploying your game for production. For more information how to exclude an asset [see here](https://support.unity3d.com/hc/en-us/articles/208456906-Excluding-Scripts-and-Assets-from-builds)._
