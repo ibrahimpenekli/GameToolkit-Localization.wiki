@@ -24,4 +24,4 @@ Settings file must be kept under any **Resources** folder. You can read detailed
   <img alt="Add used languages" src="https://github.com/ibrahimpenekli/GameToolkit-Localization/blob/master/ReadMeImages/GettingStarted/Add-used-language.png" width="600">
 
 
-* If you want to use **Quick Translate** option, you should set **Google Authentication File** claimed from **Google Cloud**. For more information look at [Quick Translate Configuration](https://github.com/ibrahimpenekli/GameToolkit-Localization/wiki/Quick-Translate-Configuration) page.
+* If you want to use **Quick Translate** option, you should set **Google Authentication File** claimed from **Google Cloud**. For more information look at [Quick Translate Configuration](Quick-Translate-Configuration) page.
