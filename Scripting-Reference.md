@@ -77,4 +77,32 @@ public class MyLocalizedCustomAsset : LocalizedAsset<MyCustomAsset>
 Congratulation! You have a custom localized asset that can use your game.
 
 ### Extending Custom Localized Asset Behaviour
-TODO
+If you want to extend localized asset behaviour, you have two options:
+* If you want to implement completely custom behaviour, you should extend from `LocalizedAssetBehaviour`.
+* If you want to create component&property based behaviour for your custom localized asset, then you should extend from `LocalizedGenericAssetBehaviour`.
+
+#### 1. Extending from `LocalizedAssetBehaviour`
+You must extend your class from `LocalizedAssetBehaviour` and override the `UpdateComponentValue()` appropriately. This method is invoked every-time when game starts or application language has changed. You sould update the component property with your custom localized asset's value.
+
+```csharp
+public class MyLocalizedAssetBehaviour : LocalizedAssetBehaviour
+{
+    public MyLocalizedCustomAsset LocalizedAsset;
+
+    protected override void UpdateComponentValue()
+    {
+        // Update the specified property with current value.
+        ... = LocalizedAsset.Value;
+    }
+}
+```
+
+
+#### 2. Extending from `LocalizedGenericAssetBehaviour<TAsset, TType>`
+The only step you need to take is the extend from `LocalizedGenericAssetBehaviour` and specify your custom asset type for the first generic parameter, and specify your asset value type as the second generic parameter. That's it!
+
+```csharp
+public class MyLocalizedAssetBehaviour : LocalizedGenericAssetBehaviour<MyLocalizedCustomAsset, MyCustomAsset>
+{
+}
+```
