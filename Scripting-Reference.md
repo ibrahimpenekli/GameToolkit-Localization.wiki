@@ -75,3 +75,6 @@ public class MyLocalizedCustomAsset : LocalizedAsset<MyCustomAsset>
 }
 ```
 Congratulation! You have a custom localized asset that can use your game.
+
+### Extending Custom Localized Asset Behaviour
+TODO
