@@ -23,4 +23,4 @@ When the game starts, the localization sets the `text` property of the selected 
 
 This generic component & property selection provides us to use at any component that has text based property. For example; we can use same behaviour with same steps for the [Text Mesh Pro](https://assetstore.unity.com/packages/essentials/beta-projects/textmesh-pro-84126) component. You should follow the similar steps for all localized asset types. For instance; attach `LocalizedSpriteBehaviour` for the [Image](https://docs.unity3d.com/Manual/script-Image.html) component and select [sprite](https://docs.unity3d.com/ScriptReference/UI.Image-sprite.html) property and done!
 
-If you want to go further and create your custom localization behaviour, see [here](https://github.com/ibrahimpenekli/GameToolkit-Localization/wiki/Scripting-Reference#extending-custom-localized-asset-behaviour).
+If you want to go further and create your custom localization behaviour, see [here](Scripting-Reference#extending-custom-localized-asset-behaviour).
