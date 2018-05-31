@@ -3,7 +3,7 @@
 ## 1. Opening Localization Explorer
 Localization explorer lets you manage your localized assets in a single window. You can access the window via
 
-`GameToolkit -> Localization -> Localization Explorer`
+`Window -> GameToolkit -> Localization -> Localization Explorer`
 
 <img alt="Opening explorer" src="https://github.com/ibrahimpenekli/GameToolkit-Localization/blob/master/ReadMeImages/LocalizationExplorer/OpeningWindow.png" width="400">
 
@@ -15,6 +15,7 @@ Localization explorer lets you manage your localized assets in a single window. 
 <img alt="Add localized asset" src="https://github.com/ibrahimpenekli/GameToolkit-Localization/blob/master/ReadMeImages/LocalizationExplorer/CreateLocalizedAsset.png" width="800">
 
 * Selected localized asset can be renamed by clicking `Rename` button and deleted by clicking `Delete` button.
+* Built-in `Duplicate (Ctrl+D)`, `Delete (Shift+Del)` and `Frame Selected (F)` commands works with multi-selection. 
 
 * Expand the created asset and add **locale (language & value pair)** as many as you want by clicking `+` button. Also you can remove the selected locale by clicking `-` button through the explorer.
   * Enter a value with selecting corresponding language
