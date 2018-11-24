@@ -1,3 +1,5 @@
+### [DEPRECATED] Please refer to new [documentation](https://hibrahimpenekli.gitbook.io/gametoolkit-localization/)
+
 ## 1. Adding the Localization package in your project
 Open or create your project in Unity.
 
