@@ -1,3 +1,5 @@
+### [DEPRECATED] Please refer to new [documentation](https://hibrahimpenekli.gitbook.io/gametoolkit-localization/)
+
 ### Localization Settings
 ```csharp
 // To get localization settings:
