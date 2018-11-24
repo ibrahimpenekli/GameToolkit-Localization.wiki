@@ -1,3 +1,5 @@
+### [DEPRECATED] Please refer to new [documentation](https://hibrahimpenekli.gitbook.io/gametoolkit-localization/)
+
 Localized assets must be attached to the actual game objects in the scene in order to set localized value to the appropriate component's attribute. The package offers various ready-to-use components.
 
 ## Localizing a [Text](https://docs.unity3d.com/Manual/script-Text.html)
