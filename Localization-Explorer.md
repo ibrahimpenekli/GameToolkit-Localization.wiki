@@ -1,3 +1,5 @@
+### [DEPRECATED] Please refer to new [documentation](https://hibrahimpenekli.gitbook.io/gametoolkit-localization/)
+
 <img alt="Localization Explorer" src="https://github.com/ibrahimpenekli/GameToolkit-Localization/blob/master/ReadMeImages/LocalizationExplorer/LocalizationExplorer.png" width="800">
 
 ## 1. Opening Localization Explorer
