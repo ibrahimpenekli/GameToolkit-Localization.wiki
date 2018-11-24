@@ -1,3 +1,5 @@
+### [DEPRECATED] Please refer to new [documentation](https://hibrahimpenekli.gitbook.io/gametoolkit-localization/)
+
 ## 1. Google Cloud Translation API
 Google Cloud Translation API provides a simple programmatic interface for translating an arbitrary string into any supported language. Quick translate uses the API for translating missing locales. Google Translate API requires an authentication for pricing. More detailed information [here](https://cloud.google.com/translate).
 
